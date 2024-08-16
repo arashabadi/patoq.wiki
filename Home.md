@@ -1,5 +1,7 @@
 # Welcome to the PATOG wiki. *Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)*
 
+> ⚠️ UNDER MAINTENANCE & UPDATES ⚠️ 
+
 ## Introduction
 
 This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
