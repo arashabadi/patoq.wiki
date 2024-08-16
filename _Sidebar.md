@@ -14,14 +14,14 @@
 - [For Biology Background](./Prerequisites.md#for-biology-background)
 
 ## Specialized Fields
-- [Genomics](./Specialized-Fields.md#genomics)
-- [Systems Biology](./Specialized-Fields.md#systems-biology)
-- [Functional Genomics](./Specialized-Fields.md#functional-genomics)
-- [Epigenomics](./Specialized-Fields.md#epigenomics)
-- [Computational Pharmacology](./Specialized-Fields.md#computational-pharmacology)
-- [Machine Learning and AI in Biology](./Specialized-Fields.md#machine-learning-and-ai-in-biology)
-- [Comparative Genomics](./Specialized-Fields.md#comparative-genomics)
-- [Computational Ecology and Evolution](./Specialized-Fields.md#computational-ecology-and-evolution)
+- [Genomics](./Specialized-Fields#genomics)
+- [Systems Biology](./Specialized-Fields#systems-biology)
+- [Functional Genomics](./Specialized-Fields#functional-genomics)
+- [Epigenomics](./Specialized-Fields#epigenomics)
+- [Computational Pharmacology](./Specialized-Fields#computational-pharmacology)
+- [Machine Learning and AI in Biology](./Specialized-Fields#machine-learning-and-ai-in-biology)
+- [Comparative Genomics](./Specialized-Fields#comparative-genomics)
+- [Computational Ecology and Evolution](./Specialized-Fields#computational-ecology-and-evolution)
 
 ## Additional Learning
 - [Online Courses](./Additional-Resources.md#online-courses)
