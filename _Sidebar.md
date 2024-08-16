@@ -1,13 +1,13 @@
 # Bioinformatics & Computational Biology Roadmap
 
 ## Main Sections
-- [Home](./Home.md)
-- [Prerequisites](./Prerequisites.md)
-- [Data Analysis and Interpretation](./Data-Analysis.md)
-- [Modeling and Simulation](./Modeling-Simulation.md)
-- [Integrated Platforms and Tools](./Integrated-Platforms.md)
-- [Specialized Fields](./Specialized-Fields.md)
-- [Additional Resources](./Additional-Resources.md)
+- [Home](./Home)
+- [Prerequisites](./Prerequisites)
+- [Data Analysis and Interpretation](./Data-Analysis)
+- [Modeling and Simulation](./Modeling-Simulation)
+- [Integrated Platforms and Tools](./Integrated-Platforms)
+- [Specialized Fields](./Specialized-Fields)
+- [Additional Resources](./Additional-Resources)
 
 ## Prerequisites
 - [For Computational Background](./Prerequisites.md#for-computational-background)
