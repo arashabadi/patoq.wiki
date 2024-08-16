@@ -1,5 +1,4 @@
-# Welcome to the PATOG wiki. 
-# Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)
+# Welcome to the PATOG wiki. *Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)*
 
 ## Introduction
 
