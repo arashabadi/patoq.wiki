@@ -6,6 +6,7 @@ Modeling and simulation are critical for understanding complex biological proces
 
 ## Key Tools and Techniques
 
+- **Molecular Docking**: AutoDock Vina for molecular modeling simulation especially for protein-ligand docking.
 - **Molecular Dynamics**: GROMACS for simulating molecular interactions.
 - **Systems Biology Models**: Tools like COPASI for simulating biochemical networks.
 - **Agent-Based Modeling**: NetLogo for simulating interactions in biological systems.
