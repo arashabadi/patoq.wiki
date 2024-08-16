@@ -17,9 +17,9 @@ Before diving into the main sections, ensure you have a solid understanding of t
 
 ## Navigation
 
-- [Prerequisites](./Prerequisites.md)
-- [Data Analysis and Interpretation](./Data-Analysis.md)
-- [Modeling and Simulation](./Modeling-Simulation.md)
-- [Integrated Platforms and Tools](./Integrated-Platforms.md)
-- [Specialized Fields](./Specialized-Fields.md)
-- [Additional Resources](./Additional-Resources.md)
+- [Prerequisites](./Prerequisites)
+- [Data Analysis and Interpretation](./Data-Analysis)
+- [Modeling and Simulation](./Modeling-Simulation)
+- [Integrated Platforms and Tools](./Integrated-Platforms)
+- [Specialized Fields](./Specialized-Fields)
+- [Additional Resources](./Additional-Resources)
