@@ -2,6 +2,8 @@
 
 > ⚠️ UNDER MAINTENANCE & UPDATES ⚠️ 
 
+![](https://github.com/cellravel/patog/blob/main/images/PATOG%20Wiki%20Intro.png)
+
 ## Introduction
 
 This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
