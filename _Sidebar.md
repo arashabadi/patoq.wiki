@@ -4,8 +4,8 @@
 - [Home](./Home)
 - [Prerequisites](./Prerequisites)
 - [Data Analysis and Interpretation](./Data-Analysis)
-- [Modeling and Simulation](./Modeling-Simulation)
-- [Integrated Platforms and Tools](./Integrated-Platforms)
+- [Modeling and Simulation](./Modeling-and-Simulation)
+- [Integrated Platforms and Tools](./Integrated-Platforms-and-Tools)
 - [Specialized Fields](./Specialized-Fields)
 - [Additional Resources](./Additional-Resources)
 
