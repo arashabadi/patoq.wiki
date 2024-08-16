@@ -1,31 +1,25 @@
-Welcome to the patog wiki!
+# Welcome to the PATOG wiki. Let's talk about Bioinformatics and Computational Biology Roadmap!
 
-Home
-├── Introduction
-├── Prerequisites for Computational vs Biology background
-├── Bioinformatics Roadmap
-│   ├── Structural Bioinformatics
-│   │   ├── Overview
-│   │   ├── Key Tools and Techniques
-│   │   ├── Learning Resources
-│   ├── Data Analysis Bioinformatics
-│   │   ├── Overview
-│   │   ├── Key Tools and Techniques
-│   │   ├── Learning Resources
-│   ├── Computational Tool Development
-│   │   ├── Overview
-│   │   ├── Key Tools and Techniques
-│   │   ├── Learning Resources
-├── Specialized Fields
-│   ├── Genomics
-│   ├── Population Genomics
-│   ├── Functional Genomics
-│   ├── Epigenomics
-│   ├── Systems Biology
-│   ├── Computational Pharmacology
-│   ├── Computational Ecology and Evolution
-│   ├── Machine Learning and AI in Biology
-└── Additional Resources
-    ├── Online Courses
-    ├── Books and Articles
-    ├── Communities and Conferences
+## Introduction
+
+This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
+
+## Overview
+
+This Wiki is structured to cover the following key areas:
+1. **Data Analysis and Interpretation**: Focused on techniques and tools for analyzing biological data.
+2. **Modeling and Simulation**: Focused on creating models and simulations of biological systems.
+3. **Integrated Platforms and Tools**: Covering modern SaaS platforms that merge both fields, providing comprehensive tools for biological research.
+
+## Getting Started
+
+Before diving into the main sections, ensure you have a solid understanding of the [Prerequisites](./Prerequisites.md) based on your background in either computational or biological sciences.
+
+## Navigation
+
+- [Prerequisites](./Prerequisites.md)
+- [Data Analysis and Interpretation](./Data-Analysis.md)
+- [Modeling and Simulation](./Modeling-Simulation.md)
+- [Integrated Platforms and Tools](./Integrated-Platforms.md)
+- [Specialized Fields](./Specialized-Fields.md)
+- [Additional Resources](./Additional-Resources.md)
