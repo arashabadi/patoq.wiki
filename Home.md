@@ -2,7 +2,7 @@
 
 > ⚠️ UNDER MAINTENANCE & UPDATES 
 
-![](https://github.com/cellravel/patog/blob/main/images/Rplot02.png)
+![](https://github.com/cellravel/patog/blob/main/images/bioinfo_curriculum_structure_fr_layout.png)
 
 ## Introduction
 
