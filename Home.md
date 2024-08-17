@@ -3,7 +3,7 @@
 > ⚠️ UNDER MAINTENANCE & UPDATES 
 
 ![](https://github.com/cellravel/patog/blob/main/images/bioinfo_curriculum_structure_fr_layout.png)
-
+[OPEN ROADMAP PHOTO_High Res](https://github.com/cellravel/patog/blob/main/images/bioinfo_curriculum_structure_fr_layout.png)
 ## Introduction
 
 This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
