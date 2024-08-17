@@ -7,7 +7,7 @@
 ## Introduction
 
 This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
-To better understand the Differences Between Computational Biology and Bioinformatics, please visit [Pluto website].(https://pluto.bio/resources/Learning%20Series/differences-between-computational-biology-and-bioinformatics)
+To better understand the Differences Between Computational Biology and Bioinformatics, please visit [Pluto website](https://pluto.bio/resources/Learning%20Series/differences-between-computational-biology-and-bioinformatics).
 
 ## Overview
 
