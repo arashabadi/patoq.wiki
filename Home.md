@@ -1,13 +1,13 @@
 # Welcome to the PATOG wiki. *Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)*
 
-> ⚠️ UNDER MAINTENANCE & UPDATES ⚠️ 
+> ⚠️ UNDER MAINTENANCE & UPDATES 
 
 ![](https://github.com/cellravel/patog/blob/main/images/PATOG%20Wiki%20Intro.png)
 
 ## Introduction
 
 This roadmap is designed to guide learners through the fields of Bioinformatics and Computational Biology. These intertwined disciplines combine biology, computer science, and mathematics to analyze, model, and interpret complex biological data and systems.
-To better understand the Differences Between Computational Biology and Bioinformatics, please visit [Pluto website](https://pluto.bio/resources/Learning%20Series/differences-between-computational-biology-and-bioinformatics)
+To better understand the Differences Between Computational Biology and Bioinformatics, please visit [Pluto website].(https://pluto.bio/resources/Learning%20Series/differences-between-computational-biology-and-bioinformatics)
 
 ## Overview
 
