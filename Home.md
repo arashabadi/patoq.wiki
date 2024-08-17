@@ -18,7 +18,7 @@ This Wiki is structured to cover the following key areas:
 
 ## Getting Started
 
-Before diving into the main sections, ensure you have a solid understanding of the [Prerequisites](./Prerequisites.md) based on your background in either computational or biological sciences.
+Before diving into the main sections, ensure you have a solid understanding of the [Prerequisites](./Prerequisites) based on your background in either computational or biological sciences.
 
 ## Navigation
 
