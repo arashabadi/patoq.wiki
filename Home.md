@@ -2,7 +2,7 @@
 
 > ⚠️ UNDER MAINTENANCE & UPDATES 
 
-![](https://github.com/cellravel/patog/blob/main/images/PATOG%20Wiki%20Intro.png)
+![](https://github.com/cellravel/patog/blob/main/images/Rplot02.png)
 
 ## Introduction
 
