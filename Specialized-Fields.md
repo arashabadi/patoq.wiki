@@ -1,3 +1,6 @@
+## Functional Genomics
+- **CRISPR Screens**
+
 # Specialized Fields in Bioinformatics and Computational Biology
 
 Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge.

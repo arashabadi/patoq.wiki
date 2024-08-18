@@ -10,8 +10,9 @@ This section focuses on the analysis and interpretation of various omics data. H
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Genomics)
 
 ## Transcriptomics
+- **Array-based Gene Expression Profiling**
 - **RNA-Seq Data Analysis**
-- **Single cell RNA-Seq Analysis**
+- **Single-Cell RNA-Seq (scRNA-seq)**
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Transcriptomics)
 
@@ -21,40 +22,28 @@ This section focuses on the analysis and interpretation of various omics data. H
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Proteomics)
 
 ## Metabolomics 
-3. **Metabolomic Pathway Analysis**
+- **Metabolomic Pathway Analysis**
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Metabolomics)
 
-
 ## Epigenomics
+- **DNA Methylation Analysis**
+- **Histone Modification Mapping**
+- **Single-Cell ATAC-Seq (scATAC-seq)**
 
-1. **DNA Methylation Analysis**
-2. **Histone Modification Mapping**
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Epigenomics)
 
 ## Metagenomics
+- **16S rRNA Sequencing**
+- **Metagenomic Assembly and Annotation**
 
-1. **16S rRNA Sequencing**
-2. **Metagenomic Assembly and Annotation**
-
-## Single-Cell Omics
-
-1. **Single-Cell RNA-Seq (scRNA-seq)**
-2. **Single-Cell ATAC-Seq**
-
-## Functional Genomics
-
-1. **CRISPR Screens**
-2. **Gene Expression Profiling**
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Metagenomics)
 
 ## Network and Pathway Analysis
+- **KEGG Pathway Analysis**
+- **Gene Ontology (GO) Enrichment Analysis**
 
-1. **KEGG Pathway Analysis**
-2. **Gene Ontology (GO) Enrichment Analysis**
-
-## Machine Learning and AI in Multi-Omics Data Analysis
-
-1. **Integrative Analysis Using Machine Learning**
-2. **AI for Predictive Modeling in Omics**
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Network-Pathway)
 
 
 <!--
@@ -65,9 +54,5 @@ This section focuses on the analysis and interpretation of various omics data. H
 
 ### Books
 - *Bioinformatics Data Skills* by Vince Buffalo.
-
-## Next Steps
-
-Explore advanced data integration techniques, machine learning applications, and the use of AI in analyzing biological datasets.
 
 -->
