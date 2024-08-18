@@ -43,7 +43,7 @@ This section focuses on the analysis and interpretation of various omics data. H
 - **KEGG Pathway Analysis**
 - **Gene Ontology (GO) Enrichment Analysis**
 
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Network-Pathway)
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Network-and-Pathway-Analysis)
 
 
 <!--
