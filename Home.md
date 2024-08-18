@@ -202,4 +202,4 @@ As you navigate the **Bioinformatics and Computational Biology Roadmap**, you ma
 
 - _Thanks to [Pedram](https://github.com/PedramKhalaj) for his help in comparing Biomedical Engineering with Bioinformatics and Computational Biology._
 
-- _Thanks to [Dr. SharifiZarchi](https://github.com/SharifiZarchi) for this Self-Study Roadmap for AI_
+- _Thanks to [Dr. SharifiZarchi](https://github.com/SharifiZarchi) for his Self-Study Roadmap for AI_
