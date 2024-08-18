@@ -193,8 +193,9 @@ As you navigate the **Bioinformatics and Computational Biology Roadmap**, you ma
 
 - **Why It's Different**: While bioinformatics plays a role in drug discovery (e.g., analyzing genetic data), biopharmaceutical engineering focuses on the production, formulation, and regulatory aspects of drug development.
 
-**Summary:**
-*Biomolecular Engineering* and *Genetic Engineering* are often debated as subfields of Biomedical Engineering, but their deep integration with bioinformatics and computational biology suggests otherwise. Biomolecular Engineering, which involves designing molecules like enzymes and antibodies, and Genetic Engineering, including CRISPR-Cas9, both rely heavily on computational tools for tasks like structure prediction and DNA sequence analysis. These fields bridge computational biology and biotechnology, with bioinformatics playing a crucial role in their processes. Thus, despite their ties to Biomedical Engineering, they are more accurately classified under bioinformatics and computational biology.
+Summary:
+
+***Biomolecular Engineering*** and ***Genetic Engineering*** are often debated as subfields of Biomedical Engineering, but their deep integration with bioinformatics and computational biology suggests otherwise. Biomolecular Engineering, which involves designing molecules like enzymes and antibodies, and Genetic Engineering, including CRISPR-Cas9, both rely heavily on computational tools for tasks like structure prediction and DNA sequence analysis. These fields bridge computational biology and biotechnology, with bioinformatics playing a crucial role in their processes. Thus, despite their ties to Biomedical Engineering, they are more accurately classified under bioinformatics and computational biology.
 
 ## Acknowledgments
 
