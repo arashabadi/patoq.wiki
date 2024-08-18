@@ -214,4 +214,4 @@ These fields bridge computational biology and biotechnology, with Bioinformatics
 
 _Thanks to [Pedram](https://github.com/PedramKhalaj) for his help in comparing Biomedical Engineering with Bioinformatics and Computational Biology._
 
-_Also, Many thanks to the [ISCB-RSG-Iran team](https://rsgiran.com/) for creating a valuable space and the collaborative brainstormings with experts from diverse backgrounds, which enabled me to enhance and invigorate this roadmap!_
+_Also, Many thanks to the [ISCB-RSG-Iran Team](https://rsgiran.com/) for creating a valuable space and the collaborative brainstorming with experts from diverse backgrounds, which enabled me to enhance and invigorate this roadmap!_
