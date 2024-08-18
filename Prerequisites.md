@@ -4,31 +4,45 @@ This section will guide you through the essential prerequisites required to star
 
 ## Biology Fundamentals
 
-1. **Molecular and Cellular Biology**
-2. **Genetics and Genomics**
-3. **Biochemistry**
+1. **Molecular and Cellular Biology**: Understanding of DNA, RNA, proteins, and gene expression.
+2. **Genetics and Genomics**: Basics of inheritance, genetic variation, and genomic sequencing.
+3. **Biochemistry**: Structure and function of macromolecules.
 4. **Biophysics**
 5. **Immunology**
 
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#GitHub-Repositories)
-
-[Learn in PATOG](./README#GitHub-Repositories)
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Biology-Fundamentals)
 
 ## Programming Fundamentals
 
-1. **Python for Bioinformatics**
-2. **R for Statistical Computing**
-3. **Unix/Linux Command Line**
-4. **Version Control with Git**
+1. **Python for Bioinformatics**: Basic syntax, data structures, and scripting for data analysis.
+2. **R for Statistical Computing**: Basic syntax, data structures, and scripting for data analysis.
+3. **Bash Scripting**: Command-line operations in Unix/Linux.
+4. **Version Control (Git, GitHub, GitLab, Bitbucket)**: Managing code and collaborations.
 5. **Best Practices in Coding**
 
-## Mathematics and Statistics
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Programming-Fundamentals)
+
+### Programming and Scripting
+- **Python or R Programming**: Basic syntax, data structures, and scripting for data analysis.
+- **Bash Scripting**: Command-line operations in Unix/Linux.
+- **Version Control (Git)**: Managing code and collaborations.
+
+### Mathematics and Statistics
+- **Basic Statistics**: Probability, distributions, hypothesis testing.
+- **Linear Algebra**: Vectors, matrices, and operations.
+- **Discrete Mathematics**: Combinatorics, graph theory, algorithms.
+
+## Mathematics and Statistics Fundamentals
 
 1. **Probability and Statistics**
 2. **Linear Algebra and Calculus**
 3. **Algorithms and Data Structures**
 4. **Discrete Mathematics**
 5. **Advanced Statistical Methods**
+
+[Learn in PATOG(Mathematics)](https://github.com/cellravel/patog?tab=readme-ov-file#Mathematics-Fundamentals)
+
+[Learn in PATOG(Statistics)](https://github.com/cellravel/patog?tab=readme-ov-file#Statistics-Fundamentals)
 
 ## Introduction to Bioinformatics
 
@@ -66,31 +80,14 @@ This section will guide you through the essential prerequisites required to star
 1. **Data Privacy in Bioinformatics**
 2. **Impact on Healthcare Systems**
 
-
-
-## For Computational Background
-
-### Biology and Life Sciences
-- **Molecular Biology**: Understanding of DNA, RNA, proteins, and gene expression.
-- **Genetics**: Basics of inheritance, genetic variation, and genomic sequencing.
-- **Biochemistry**: Structure and function of macromolecules.
-
+<!-- 
 ### Learning Resources
 - **Books**: *Molecular Biology of the Cell* by Bruce Alberts.
 - **Online Courses**: [Introduction to Biology: The Secret of Life](https://www.edx.org/course/introduction-to-biology-the-secret-of-life) on edX.
 
-## For Biology Background
-
-### Programming and Scripting
-- **Python or R Programming**: Basic syntax, data structures, and scripting for data analysis.
-- **Bash Scripting**: Command-line operations in Unix/Linux.
-- **Version Control (Git)**: Managing code and collaborations.
-
-### Mathematics and Statistics
-- **Basic Statistics**: Probability, distributions, hypothesis testing.
-- **Linear Algebra**: Vectors, matrices, and operations.
-- **Discrete Mathematics**: Combinatorics, graph theory, algorithms.
 
 ### Learning Resources
 - **Books**: *Python for Biologists* by Martin Jones.
 - **Online Courses**: [Python for Data Science and AI](https://www.coursera.org/learn/python-for-applied-data-science-ai) on Coursera.
+
+-->
