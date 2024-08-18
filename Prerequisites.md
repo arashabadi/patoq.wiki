@@ -18,7 +18,7 @@ This section will guide you through the essential prerequisites required to star
 - **R for Statistical Computing**: Basic syntax, data structures, and scripting for data analysis.
 - **Bash Scripting**: Command-line operations in Unix/Linux.
 - **Version Control (Git, GitHub, GitLab, Bitbucket)**: Managing code and collaborations.
-- **Best Practices in Coding**
+- **Other Languages and Best Practices in Coding**
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Programming-Fundamentals)
 

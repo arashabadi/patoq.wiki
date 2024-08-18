@@ -5,6 +5,12 @@
 
 Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge.
 
+## Machine Learning and AI in Structural Biology
+
+1. **AI for Protein Folding**
+2. **Structure-Based Drug Design**
+
+
 ## Genomics
 Study of genomes, including sequencing, annotation, and comparative genomics.
 
