@@ -22,18 +22,39 @@ This section will guide you through the essential prerequisites required to star
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Programming-Fundamentals)
 
-## Mathematics and Statistics Fundamentals
+## Mathematics Fundamentals
 
-- **Probability and Statistics**
 - **Linear Algebra**: Vectors, matrices, and operations.
 - **Calculus**: Differential calculus and integral calculus.
 - **Algorithms and Data Structures**
 - **Discrete Mathematics**: Combinatorics, graph theory, algorithms.
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Mathematics-Fundamentals)
+
+## Statistics and Probability Fundamentals
+
+- **Probability and Statistics**
 - **Advanced Statistical Methods**
 
-[Learn in PATOG(Mathematics)](https://github.com/cellravel/patog?tab=readme-ov-file#Mathematics-Fundamentals)
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Statistics-and-Probability-Fundamentals)
 
-[Learn in PATOG(Statistics)](https://github.com/cellravel/patog?tab=readme-ov-file#Statistics-Fundamentals)
+## Project Management and Communication Skills
+
+- **Collaboration with Multidisciplinary Teams**
+- **Effective Communication of Scientific Research**
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Project-Management-and-Communication-Skills)
+
+## Case Studies and Practical Applications
+
+- **Real-World Applications of Bioinformatics**
+- **Case Studies in Genomics, Proteomics, etc.**
+- **Hands-On Projects with Public Datasets (NCBI, EMBL, TCGA)**
+- **Recommended Platforms and Software (Galaxy, Cytoscape)**
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Case-Studies-and-Practical-Applications)
+
+<!-- 
 
 ## Introduction to Bioinformatics
 
@@ -49,18 +70,6 @@ This section will guide you through the essential prerequisites required to star
 - **Introduction to Systems Biology**
 - **Evolutionary Biology**
 
-## Project Management and Communication Skills
-
-- **Collaboration with Multidisciplinary Teams**
-- **Effective Communication of Scientific Research**
-
-## Case Studies and Practical Applications
-
-- **Real-World Applications of Bioinformatics**
-- **Case Studies in Genomics, Proteomics, etc.**
-- **Hands-On Projects with Public Datasets (NCBI, EMBL, TCGA)**
-- **Recommended Platforms and Software (Galaxy, Cytoscape)**
-
 ## Emerging Technologies
 
 - **CRISPR and Gene Editing**
@@ -71,7 +80,7 @@ This section will guide you through the essential prerequisites required to star
 - **Data Privacy in Bioinformatics**
 - **Impact on Healthcare Systems**
 
-<!-- 
+
 ### Learning Resources
 - **Books**: *Molecular Biology of the Cell* by Bruce Alberts.
 - **Online Courses**: [Introduction to Biology: The Secret of Life](https://www.edx.org/course/introduction-to-biology-the-secret-of-life) on edX.
