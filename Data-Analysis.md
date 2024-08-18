@@ -1,15 +1,63 @@
-# Data Analysis and Interpretation in Bioinformatics and Computational Biology
+# Omics Data Analysis and Interpretation
 
-## Overview
+This section focuses on the analysis and interpretation of various omics data. Here, you will explore the tools, techniques, and methodologies used in analyzing genomics, transcriptomics, proteomics, and other omics data.
 
-This section focuses on methods and tools for analyzing biological data, such as DNA/RNA sequences, protein structures, and clinical data. It includes both bioinformatics tools for data analysis and computational biology approaches for interpreting complex biological datasets.
+## Genomics 
+- **Genome Sequencing (GS) Analysis**
+- **Exome Sequencing (ES) Analysis**
+- **Genome-Wide Association Study (GWAS) Analysis**
 
-## Key Tools and Techniques
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Genomics)
 
-- **Sequence Alignment Tools**: BLAST, Clustal Omega.
-- **Gene Expression Analysis**: RNA-Seq analysis using DESeq2.
-- **Network Analysis**: Tools like Cytoscape for analyzing biological networks.
+## Transcriptomics
+- **RNA-Seq Data Analysis**
+- **Single cell RNA-Seq Analysis**
 
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Transcriptomics)
+
+## Proteomics 
+- **Mass Spectrometry Data Analysis**
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Proteomics)
+
+## Metabolomics 
+3. **Metabolomic Pathway Analysis**
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Metabolomics)
+
+
+## Epigenomics
+
+1. **DNA Methylation Analysis**
+2. **Histone Modification Mapping**
+
+## Metagenomics
+
+1. **16S rRNA Sequencing**
+2. **Metagenomic Assembly and Annotation**
+
+## Single-Cell Omics
+
+1. **Single-Cell RNA-Seq (scRNA-seq)**
+2. **Single-Cell ATAC-Seq**
+
+## Functional Genomics
+
+1. **CRISPR Screens**
+2. **Gene Expression Profiling**
+
+## Network and Pathway Analysis
+
+1. **KEGG Pathway Analysis**
+2. **Gene Ontology (GO) Enrichment Analysis**
+
+## Machine Learning and AI in Multi-Omics Data Analysis
+
+1. **Integrative Analysis Using Machine Learning**
+2. **AI for Predictive Modeling in Omics**
+
+
+<!--
 ## Learning Resources
 
 ### Online Courses
@@ -21,3 +69,5 @@ This section focuses on methods and tools for analyzing biological data, such as
 ## Next Steps
 
 Explore advanced data integration techniques, machine learning applications, and the use of AI in analyzing biological datasets.
+
+-->

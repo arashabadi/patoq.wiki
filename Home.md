@@ -80,7 +80,6 @@ Home
 │   │   ├── Quantum Computing in Bioinformatics
 │   ├── Ethical and Societal Impact
 │   │   ├── Data Privacy in Bioinformatics
-│   │   ├── Bioterrorism and Biosecurity
 │   │   ├── Impact on Healthcare Systems
 
 ├── Main Sections
