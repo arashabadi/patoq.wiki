@@ -22,22 +22,13 @@ This section will guide you through the essential prerequisites required to star
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Programming-Fundamentals)
 
-### Programming and Scripting
-- **Python or R Programming**: Basic syntax, data structures, and scripting for data analysis.
-- **Bash Scripting**: Command-line operations in Unix/Linux.
-- **Version Control (Git)**: Managing code and collaborations.
-
-### Mathematics and Statistics
-- **Basic Statistics**: Probability, distributions, hypothesis testing.
-- **Linear Algebra**: Vectors, matrices, and operations.
-- **Discrete Mathematics**: Combinatorics, graph theory, algorithms.
-
 ## Mathematics and Statistics Fundamentals
 
 1. **Probability and Statistics**
-2. **Linear Algebra and Calculus**
+2. **Linear Algebra**: Vectors, matrices, and operations.
+3. **Calculus**: Differential calculus and integral calculus.
 3. **Algorithms and Data Structures**
-4. **Discrete Mathematics**
+4. **Discrete Mathematics**: Combinatorics, graph theory, algorithms.
 5. **Advanced Statistical Methods**
 
 [Learn in PATOG(Mathematics)](https://github.com/cellravel/patog?tab=readme-ov-file#Mathematics-Fundamentals)
