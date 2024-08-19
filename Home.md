@@ -24,11 +24,11 @@ This roadmap is like a vast, intricate puzzle, with its beauty lying in the free
 
 ### Navigating the Puzzle: Key Sections
 - **[Prerequisites](./Prerequisites)**: Foundational knowledge in biology, programming, mathematics, and more to prepare for advanced topics.
-- **[Data Analysis and Interpretation](./Data-Analysis.md)**: Techniques and tools for analyzing multi-omics data.
-- **[Modeling and Simulation](./Modeling-Simulation.md)**: Modeling and simulation of biological systems.
-- **[Integrated Platforms, Tools, and Technologies](./Platforms-Tools.md)**: Modern SaaS platforms, HPC, and data visualization tools.
-- **[Specialized Topics](./Specialized-Topics.md)**: Machine Learning and AI, Clinical Bioinformatics, Personalized Medicine, and more.
-- **[Additional Resources](./Additional-Resources.md)**: Books, courses, and career guidance.
+- **[Data Analysis and Interpretation](./Data-Analysis)**: Techniques and tools for analyzing multi-omics data.
+- **[Modeling and Simulation](./Modeling-and-Simulation)**: Modeling and simulation of biological systems.
+- **[Integrated Platforms, Tools, and Technologies](./Integrated-Platforms-and-Tools)**: Modern SaaS platforms, HPC, and data visualization tools.
+- **[Specialized Topics](./Specialized-Topics)**: Machine Learning and AI, Clinical Bioinformatics, Personalized Medicine, and more.
+- **[Additional Resources](./Additional-Resources)**: Books, courses, and career guidance.
 
 However, it's important to remember one key strategy: 
 > When solving a puzzle, it's often easiest to start by assembling the border pieces and then work towards filling in the center. In this context, the "border pieces" represent the prerequisites. To make your learning journey more manageable, begin with the prerequisites, then explore any area that piques your interest, jumping into it using the T-shaped approach.
