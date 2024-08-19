@@ -1,5 +1,7 @@
 # Additional Learning Resources
+[Visit PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Additional-Resources)
 
+<!-- 
 ## Online Courses
 - [HarvardX Data Analysis for Life Sciences](https://www.edx.org/professional-certificate/harvardx-data-analysis-for-life-sciences) on edX.
 - [Data Science Specialization](https://www.coursera.org/specializations/jhu-data-science) on Coursera.
@@ -18,3 +20,6 @@
 
 ## Open-Source Projects
 - Contribute to projects like [Biopython](https://biopython.org/), [SeqAn](https://www.seqan.de/), or [Galaxy](https://galaxyproject.org/).
+
+
+-->
