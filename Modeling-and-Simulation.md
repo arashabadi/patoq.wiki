@@ -1,4 +1,51 @@
 # Modeling and Simulation in Computational Biology
+### **Molecular Modeling and Dynamics**
+
+Molecular Modeling and Dynamics are critical techniques in computational biology that provide insights into the structure, function, and interactions of biological molecules. These methods are widely used in drug discovery, protein engineering, and the study of molecular mechanisms at an atomic level.
+
+#### **Molecular Dynamics (MD) Simulations**
+- **Overview**:
+  - Molecular Dynamics (MD) simulations involve the computational modeling of the physical movements of atoms and molecules over time. These simulations help in understanding the dynamic behavior of molecular systems, including conformational changes, molecular interactions, and thermodynamic properties.
+
+- **Key Applications**:
+  - **Protein Dynamics**: Studying how proteins fold, move, and interact with other molecules, which is essential for understanding their function and stability.
+  - **Drug Design and Interaction Studies**: Investigating the interactions between drug candidates and their target molecules, helping to optimize binding affinity and specificity.
+  - **Membrane Protein Simulations**: Modeling the behavior of proteins within lipid membranes to understand their function in a cellular context.
+
+- **Tools**:
+  - **GROMACS**: A widely used software for MD simulations, known for its efficiency in simulating large and complex biomolecular systems.
+  - **LAMMPS**: A highly flexible and scalable tool for performing MD simulations, particularly suited for both molecular and materials science.
+  - **AMBER**: A software suite that offers a variety of tools for MD simulations, with a focus on the simulation of proteins and nucleic acids.
+
+#### **Molecular Modeling**
+- **Overview**:
+  - Molecular modeling involves creating and manipulating 3D models of molecules to predict and analyze their structure, interactions, and properties. This technique is foundational in rational drug design and the study of molecular mechanisms.
+
+- **Key Applications**:
+  - **Structure-Based Drug Design**: Designing new therapeutic compounds by modeling their interaction with biological targets, such as enzymes or receptors.
+  - **Protein-Ligand Docking**: Predicting the preferred orientation of a ligand when it binds to a protein, which is crucial for drug efficacy.
+  - **Virtual Screening**: Computationally screening large libraries of compounds to identify potential drugs that interact with a specific target.
+
+- **Tools**:
+  - **PyMOL**: A powerful visualization tool for creating and analyzing 3D models of biomolecules, commonly used in structural biology and drug design.
+  - **Chimera**: A versatile tool for the visualization and analysis of molecular structures, with capabilities for working with density maps and sequence alignments.
+  - **AutoDock**: A widely used tool for predicting the binding orientation of small molecules (ligands) to their protein targets.
+
+#### **Protein Structure Prediction**
+- **Overview**:
+  - Protein structure prediction uses computational techniques to determine the 3D structure of a protein from its amino acid sequence. Accurate prediction is crucial for understanding protein function, especially when experimental structures are not available.
+
+- **Key Approaches**:
+  - **Homology Modeling**: Predicting a protein’s structure based on its similarity to one or more known structures.
+  - **Ab Initio Modeling**: Predicting protein structures from first principles, without relying on homologous structures, by using physical and chemical rules.
+  - **Protein Threading**: Aligning a protein sequence to known structural motifs to predict its fold.
+
+- **Tools**:
+  - **AlphaFold**: An AI-driven tool that has revolutionized protein structure prediction by achieving near-experimental accuracy in many cases.
+  - **Rosetta**: A comprehensive software suite for protein structure prediction, homology modeling, and protein design.
+  - **MODELLER**: A tool specifically designed for comparative modeling of protein 3D structures based on known templates.
+
+<!--
 
 Modeling and simulation are critical for understanding complex biological processes that are difficult to study experimentally. This section will cover various approaches, tools, and techniques used in computational modeling and simulations.
 
@@ -6,6 +53,8 @@ Modeling and simulation are critical for understanding complex biological proces
 - **Molecular Dynamics (MD) Simulations**: GROMACS/LAMMPS for Simulating the physical movements of atoms and molecules over time and in molecular interactions.
 - **Molecular Modeling**: Involves creating 3D models of molecules to study their interactions and properties.
 - **Protein Structure Prediction**
+
+-->
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Molecular-Modeling-and-Dynamics)
 
