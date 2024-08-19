@@ -54,13 +54,13 @@ AI in bioinformatics and computational biology is an expansive field that levera
 - **AI for Protein Folding**: Utilizing AI, including deep learning models like AlphaFold, to predict protein structures with high accuracy, transforming our understanding of protein folding mechanisms.
 - **Structure-Based Drug Design**: Leveraging AI to predict molecular interactions with protein structures, accelerating drug discovery processes by integrating AI with molecular docking and virtual screening techniques.
 
-### **AI is Very Broad**
+### **AI is Broad**
 AI's application in bioinformatics and computational biology is not limited to just a few areas. The field is incredibly broad, with numerous subfields that are revolutionizing research and applications in life sciences. Here are 10 additional subfields where AI (ML and DL) is making significant contributions:
 
 1. **Genomic Data Interpretation**: AI algorithms for interpreting large-scale genomic data, including variant calling and annotation.
 2. **Metabolomics Data Analysis**: Applying AI to analyze complex metabolomic datasets, identifying biomarkers and metabolic pathways.
 3. **Image Analysis in Microscopy**: Using AI for automated analysis of microscopic images, including cell segmentation and phenotype classification.
-4. **Predictive Modeling of Disease Outcomes**: Developing AI models to predict disease progression and patient outcomes based on multi-omics data.
+4. **Predictive Modeling of Disease Outcomes and Perturbation modeling**: Developing AI models to predict disease progression and patient outcomes based on multi-omics data.
 5. **Natural Language Processing (NLP) for Literature Mining**: AI-driven NLP techniques for extracting relevant biological information from vast scientific literature.
 6. **AI-Driven Pathway Reconstruction**: Leveraging AI to reconstruct biological pathways and networks from omics data.
 7. **Drug Repurposing**: Using AI to identify new therapeutic uses for existing drugs by analyzing biological and chemical data.
@@ -264,7 +264,7 @@ Good luck with your journey into the fascinating world of AI!
 
 
 
-
+<!--
 
 <!--
 Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge, along with a detailed roadmap for learning Artificial Intelligence (AI), especially for those aspiring to become advanced developers or researchers in the field. Also those fields that are not directly coming from Bioinformatics and Computational Biology but entangled with it!
@@ -593,5 +593,8 @@ Modeling ecological systems and evolutionary processes using computational tools
   - Course offering practical skills for analyzing genomic data, focusing on high-throughput sequencing.
 
 
+
+
+-->
 
 -->
