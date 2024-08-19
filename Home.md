@@ -2,7 +2,7 @@
 *Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)*
 
 > ⚠️ UNDER MAINTENANCE & UPDATES
-<img src="https://github.com/cellravel/patog/blob/main/images/puzzle.png" width="600" height="600">
+<img src="https://github.com/cellravel/patog/blob/main/images/puzzle.png" width="500" height="500">
 
 [ROADMAP Graph(fr)](https://raw.githubusercontent.com/cellravel/patog/main/images/bioinfo_curriculum_structure_fr_layout.png)
 
