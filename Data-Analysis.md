@@ -19,6 +19,7 @@ This section focuses on the analysis and interpretation of various omics data. H
 
 ## Proteomics 
 - **Mass Spectrometry Data Analysis**
+- **Single-Cell Mass Cytometry**
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Proteomics)
 
