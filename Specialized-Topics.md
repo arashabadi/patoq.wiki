@@ -132,89 +132,6 @@ Brain-inspired chips are designed with reference to the structure of human brain
 ### **Challenges in Brain-Inspired Computing**
 Despite significant progress, brain-inspired computing faces challenges, including the unclear mechanisms of brain cognition, the development of brain-inspired computational models and algorithms, and the constraints of current computational architecture and capabilities.
 
-
-<!--
-Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge, along with a detailed roadmap for learning Artificial Intelligence (AI), especially for those aspiring to become advanced developers or researchers in the field. Also those fields that are not directly coming from Bioinformatics and Computational Biology but entangled with it!
-
-## Multi-omics 
-Multi-omics integrates various "omics" layers such as genomics, transcriptomics, proteomics, and metabolomics to offer a comprehensive understanding of biological systems. This approach can be applied both in bulk analyses, where data from large populations of cells are averaged, and in single-cell analyses, which provide insights into cellular heterogeneity by examining individual cells. Additionally, spatial single-cell technologies combine single-cell resolution with spatial context, enabling the study of cellular interactions within their native tissue environments, thus offering a more detailed and contextual understanding of complex biological processes.
-
-## Artificial Intelligence (AI)
-- **AI for single cell open questions**
-
-- **AI for Protein Folding**  
-   - Application of AI, including deep learning models like AlphaFold, to predict protein structures with high accuracy.
-   - Understanding the role of AI in determining the 3D structure of proteins from amino acid sequences.
-  
-- **Structure-Based Drug Design**  
-   - Utilizing AI to predict how different molecules interact with protein structures, accelerating the drug discovery process.
-   - Integration of AI with molecular docking and virtual screening techniques.
-
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Artificial-Intelligence)
-
-
-## Clinical Bioinformatics
-- **Role in Personalized Medicine**  
-  - Application of bioinformatics tools to tailor medical treatment to individual genetic profiles.
-  - Integration of multi-omics data for comprehensive patient care.
-  
-- **Integration with Electronic Health Records (EHR)**  
-  - Utilizing bioinformatics to analyze and integrate genomic data with clinical records, improving diagnostic accuracy and treatment efficacy.
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Clinical-Bioinformatics)
-
-
-## Agricultural Bioinformatics
-- **Genomic Selection in Crops**  
-  - Use of bioinformatics to identify genetic markers associated with desirable traits in crops, aiding in the selection of superior varieties.
-  
-- **Bioinformatics in Animal Breeding**  
-  - Application of genomics and bioinformatics to improve traits in livestock through selective breeding programs.
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Agricultural-Bioinformatics)
-
-
-## Synthetic Biology
-
-- **Gene Circuit Design**  
-  - Design and simulation of synthetic gene networks using computational tools to achieve desired cellular behaviors.
-  
-- **Synthetic Genomes**  
-  - Construction and analysis of synthetic genomes, enabling the creation of organisms with novel traits or functions.
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Synthetic-Biology)
-
-
-## Personalized Medicine
-
-- **Pharmacogenomics**  
-  - Study of how genetic variation affects an individual's response to drugs, leading to more effective and safer medications.
-  
-- **Biomarker Discovery**  
-  - Use of bioinformatics to identify molecular markers that can predict disease risk, prognosis, and treatment response.
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Personalized-Medicine)
-
-## Environmental Bioinformatics & Epidemiology
-
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Environmental-Bioinformatics-&-Epidemiology)
-
-
-
-
-## Biomolecular Engineering
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Biomolecular-Engineering)
-
-
-## Genetic Engineering
-
-
-[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Genetic-Engineering)
-
-
 ---
 
 # Roadmap for Artificial Intelligence (AI)
@@ -336,6 +253,103 @@ Good luck with your journey into the fascinating world of AI!
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
+Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge, along with a detailed roadmap for learning Artificial Intelligence (AI), especially for those aspiring to become advanced developers or researchers in the field. Also those fields that are not directly coming from Bioinformatics and Computational Biology but entangled with it!
+
+## Multi-omics 
+Multi-omics integrates various "omics" layers such as genomics, transcriptomics, proteomics, and metabolomics to offer a comprehensive understanding of biological systems. This approach can be applied both in bulk analyses, where data from large populations of cells are averaged, and in single-cell analyses, which provide insights into cellular heterogeneity by examining individual cells. Additionally, spatial single-cell technologies combine single-cell resolution with spatial context, enabling the study of cellular interactions within their native tissue environments, thus offering a more detailed and contextual understanding of complex biological processes.
+
+## Artificial Intelligence (AI)
+- **AI for single cell open questions**
+
+- **AI for Protein Folding**  
+   - Application of AI, including deep learning models like AlphaFold, to predict protein structures with high accuracy.
+   - Understanding the role of AI in determining the 3D structure of proteins from amino acid sequences.
+  
+- **Structure-Based Drug Design**  
+   - Utilizing AI to predict how different molecules interact with protein structures, accelerating the drug discovery process.
+   - Integration of AI with molecular docking and virtual screening techniques.
+
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Artificial-Intelligence)
+
+
+## Clinical Bioinformatics
+- **Role in Personalized Medicine**  
+  - Application of bioinformatics tools to tailor medical treatment to individual genetic profiles.
+  - Integration of multi-omics data for comprehensive patient care.
+  
+- **Integration with Electronic Health Records (EHR)**  
+  - Utilizing bioinformatics to analyze and integrate genomic data with clinical records, improving diagnostic accuracy and treatment efficacy.
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Clinical-Bioinformatics)
+
+
+## Agricultural Bioinformatics
+- **Genomic Selection in Crops**  
+  - Use of bioinformatics to identify genetic markers associated with desirable traits in crops, aiding in the selection of superior varieties.
+  
+- **Bioinformatics in Animal Breeding**  
+  - Application of genomics and bioinformatics to improve traits in livestock through selective breeding programs.
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Agricultural-Bioinformatics)
+
+
+## Synthetic Biology
+
+- **Gene Circuit Design**  
+  - Design and simulation of synthetic gene networks using computational tools to achieve desired cellular behaviors.
+  
+- **Synthetic Genomes**  
+  - Construction and analysis of synthetic genomes, enabling the creation of organisms with novel traits or functions.
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Synthetic-Biology)
+
+
+## Personalized Medicine
+
+- **Pharmacogenomics**  
+  - Study of how genetic variation affects an individual's response to drugs, leading to more effective and safer medications.
+  
+- **Biomarker Discovery**  
+  - Use of bioinformatics to identify molecular markers that can predict disease risk, prognosis, and treatment response.
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Personalized-Medicine)
+
+## Environmental Bioinformatics & Epidemiology
+
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Environmental-Bioinformatics-&-Epidemiology)
+
+
+
+
+## Biomolecular Engineering
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Biomolecular-Engineering)
+
+
+## Genetic Engineering
+
+
+[Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Genetic-Engineering)
+-->
+
+
+
 <!-- 
 # Roadmap for Artificial Intelligence (AI)
 _Thanks to [Dr. SharifiZarchi](https://github.com/SharifiZarchi) for this Self-Study Roadmap for AI_
@@ -433,7 +447,7 @@ If your goal is to gain deep knowledge and become an advanced AI developer or re
 Good luck with your journey into the fascinating world of AI!
 
 
-
+-->
 
 - **CRISPR Screens**
 
