@@ -17,7 +17,6 @@ Modeling and simulation are critical for understanding complex biological proces
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Systems-Biology)
 
 ## Computational Ecology, Evolution and Phylogenetics
-### **Computational Ecology, Evolution, and Phylogenetics**
 
 This field integrates computational approaches to study the interactions between organisms and their environments, the mechanisms driving evolutionary change, and the relationships among species over time. Below are the key areas, tools, and applications in this interdisciplinary domain:
 
