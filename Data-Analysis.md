@@ -1,4 +1,4 @@
-# Omics Data Analysis and Interpretation
+# Omics Data Analysis and Interpretation in Bioinformatics
 
 This section focuses on the analysis and interpretation of various omics data. Here, you will explore the tools, techniques, and methodologies used in analyzing genomics, transcriptomics, proteomics, and other omics data.
 
