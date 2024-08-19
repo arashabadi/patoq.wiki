@@ -1,6 +1,7 @@
 
 # Specialized Fields in Bioinformatics and Computational Biology
 
+<!--
 Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge, along with a detailed roadmap for learning Artificial Intelligence (AI), especially for those aspiring to become advanced developers or researchers in the field. Also those fields that are not directly coming from Bioinformatics and Computational Biology but entangled with it!
 
 ## Multi-omics 
@@ -299,12 +300,6 @@ If your goal is to gain deep knowledge and become an advanced AI developer or re
 
 Good luck with your journey into the fascinating world of AI!
 
--->
-
-
-
-
-<!--
 
 
 
