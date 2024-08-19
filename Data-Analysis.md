@@ -6,6 +6,7 @@ This section focuses on the analysis and interpretation of various omics data. H
 - **Genome Sequencing (GS) Analysis**
 - **Exome Sequencing (ES) Analysis**
 - **Genome-Wide Association Study (GWAS) Analysis**
+- **Genome Assembly**
 
 [Learn in PATOG](https://github.com/cellravel/patog?tab=readme-ov-file#Genomics)
 
