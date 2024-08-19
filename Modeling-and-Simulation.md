@@ -1,4 +1,4 @@
-# Modeling and Simulation in Computational Biology
+# Modeling and Simulation in Computational and Structural Biology
 ### **Molecular Modeling and Dynamics**
 
 Molecular Modeling and Dynamics are critical techniques in computational biology that provide insights into the structure, function, and interactions of biological molecules. These methods are widely used in drug discovery, protein engineering, and the study of molecular mechanisms at an atomic level.
