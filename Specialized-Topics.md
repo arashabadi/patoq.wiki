@@ -447,7 +447,7 @@ If your goal is to gain deep knowledge and become an advanced AI developer or re
 Good luck with your journey into the fascinating world of AI!
 
 
--->
+<!--
 
 - **CRISPR Screens**
 
