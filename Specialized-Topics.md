@@ -3,12 +3,17 @@
 
 Bioinformatics and computational biology have numerous specialized subfields. This section introduces some of the most important areas where these disciplines converge, along with a detailed roadmap for learning Artificial Intelligence (AI), especially for those aspiring to become advanced developers or researchers in the field. Also those fields that are not directly coming from Bioinformatics and Computational Biology but entangled with it!
 
+## Multi-omics 
+Multi-omics integrates various "omics" layers such as genomics, transcriptomics, proteomics, and metabolomics to offer a comprehensive understanding of biological systems. This approach can be applied both in bulk analyses, where data from large populations of cells are averaged, and in single-cell analyses, which provide insights into cellular heterogeneity by examining individual cells. Additionally, spatial single-cell technologies combine single-cell resolution with spatial context, enabling the study of cellular interactions within their native tissue environments, thus offering a more detailed and contextual understanding of complex biological processes.
+
 ## Artificial Intelligence (AI)
-1. **AI for Protein Folding**  
+- **AI for single cell open questions**
+
+- **AI for Protein Folding**  
    - Application of AI, including deep learning models like AlphaFold, to predict protein structures with high accuracy.
    - Understanding the role of AI in determining the 3D structure of proteins from amino acid sequences.
   
-2. **Structure-Based Drug Design**  
+- **Structure-Based Drug Design**  
    - Utilizing AI to predict how different molecules interact with protein structures, accelerating the drug discovery process.
    - Integration of AI with molecular docking and virtual screening techniques.
 
