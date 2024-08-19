@@ -3,7 +3,7 @@
 
 > ⚠️ UNDER MAINTENANCE & UPDATES
 
-![Bioinformatics Roadmap](https://github.com/cellravel/patog/blob/main/images/bioinfo_curriculum_structure_fr_layout.png)
+![Bioinformatics Roadmap](https://github.com/cellravel/patog/blob/main/images/puzzle.png)
 [ROADMAP Graph(fr)](https://raw.githubusercontent.com/cellravel/patog/main/images/bioinfo_curriculum_structure_fr_layout.png)
 
 ## Introduction
