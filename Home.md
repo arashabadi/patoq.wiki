@@ -1,5 +1,5 @@
 # Welcome to the PATOG Wiki
-*Bioinformatics and Computational Biology Learning Roadmap (from ZERO to HERO!)*
+*Bioinformatics, Quantitative and Computational Biology Learning Roadmap (from ZERO to HERO!)*
 
 > ⚠️ UNDER MAINTENANCE & UPDATES
 <img src="https://github.com/cellravel/patog/blob/main/images/puzzle.png" width="500" height="500">
